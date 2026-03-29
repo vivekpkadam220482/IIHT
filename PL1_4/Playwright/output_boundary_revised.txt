@@ -1,0 +1,10 @@
+1_verifyTheLogoutFunctionality=false
+ts-2VerifyNewHolidaysCouldBeCreated=true
+ts-3VerifyAnErrorAppearsWhenPasswordAndConfirmPasswordMismatch=true
+ts-4VerifyAdminCanAddRecord=true
+ts-5VerifyUserShouldBeDeletedFromTheTable=true
+ts-6VerifyImageCouldBeUploadedAsProfilePic=false
+ts-7VerifyAdminCanEditRecord=true
+ts-8VerifyAdminCanSortTheRecord=true
+ts-9VerifyNewTabOpensOnClickingTheUpgradeButton=true
+ts-10VerifyTooltipShowsUpWhenHoveredOver'help'Button(questionMark)=true

@@ -1,0 +1,10 @@
+ts-1:ValidateSuccessfulProfilePictureUpload=true
+ts-2:EnsureAdminCanEditUserRecords=false
+ts-3:VerifyAdminUserListSortingFunctionality=true
+ts-4:ConfirmNewTabOpensUponClickingThe'upgrade'Button=true
+ts-5:ValidateTooltipVisibilityOnHoveringOver'help'Button=true
+ts-6:ConfirmAdminSearchFunctionalityFiltersCorrectRoles=true
+ts-7:ValidatePhotoSharingFunctionalityWithConfirmationMessage=true
+ts-8:Verify'like'ButtonIncrementsLikeCount=true
+ts-9:EnsureCommentCanBeSuccessfullyAddedToAPost=true
+ts-10:VerifyPostContentCanBeEditedSuccessfully=false
